@@ -1,11 +1,18 @@
 # Flux — Business Suite Dashboard
 
-A modern SaaS dashboard built with **Next.js 16**, **shadcn/ui v4**, and **Tailwind CSS v4**.
+A modern SaaS dashboard built with **Next.js 16**, **shadcn/ui v4**, and **Tailwind CSS v4**. Designed as a notary business platform with client management, document workflows, and analytics.
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge)](https://senury-frontend-showcase.vercel.app)
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-v4-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![Tailwind](https://img.shields.io/badge/Tailwind-v4-06B6D4)
+
+## Links
+
+- **Live Demo:** [senury-frontend-showcase.vercel.app](https://senury-frontend-showcase.vercel.app)
+- **Repository:** [github.com/syahra712/flux-dashboard](https://github.com/syahra712/flux-dashboard)
 
 ## Features
 
@@ -19,16 +26,20 @@ A modern SaaS dashboard built with **Next.js 16**, **shadcn/ui v4**, and **Tailw
 
 ## Tech Stack
 
-- Next.js 16 (App Router, RSC)
-- shadcn/ui v4 (base-ui primitives)
-- Tailwind CSS v4
-- Recharts
-- Lucide Icons
-- TypeScript 5
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | App Router, React Server Components |
+| shadcn/ui v4 | UI primitives (base-ui) |
+| Tailwind CSS v4 | Utility-first styling |
+| Recharts | Charts and data visualization |
+| Lucide Icons | Icon system |
+| TypeScript 5 | Type safety |
 
 ## Getting Started
 
 ```bash
+git clone https://github.com/syahra712/flux-dashboard.git
+cd flux-dashboard
 npm install
 npm run dev
 ```
@@ -56,3 +67,7 @@ src/
     ├── use-chart-colors.ts   # Theme-reactive chart colors
     └── use-mobile.ts         # Mobile breakpoint detection
 ```
+
+## License
+
+MIT
